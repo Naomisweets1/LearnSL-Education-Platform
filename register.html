@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - LearnSL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="logo">LearnSL</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="materials.html">Materials</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html" class="nav-btn">Sign Up</a>
+        <a href="login.html" class="nav-outline">Login</a>
+    </nav>
+</header>
+
+<section class="auth-section">
+
+    <div class="auth-left">
+        <span class="section-label">Join LearnSL</span>
+        <h2>Start Your Learning Journey Today</h2>
+
+        <p>
+            Create your LearnSL student account and gain access to courses,
+            learning materials, study resources, and academic support designed
+            for students in Sierra Leone.
+        </p>
+
+        <div class="auth-benefits">
+
+            <div class="benefit-item">
+                <span>✓</span>
+                <p>Access beginner-friendly courses</p>
+            </div>
+
+            <div class="benefit-item">
+                <span>✓</span>
+                <p>Explore digital learning materials</p>
+            </div>
+
+            <div class="benefit-item">
+                <span>✓</span>
+                <p>Apply for learning opportunities online</p>
+            </div>
+
+            <div class="benefit-item">
+                <span>✓</span>
+                <p>Learn anytime from any device</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="auth-card">
+
+        <h2>Student Sign Up</h2>
+        <p>Create your account by filling in the form below.</p>
+
+        <form id="registrationForm" class="auth-form">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label>Select Course</label>
+            <select id="course" required>
+                <option value="">Choose a Course</option>
+                <option>Web Design</option>
+                <option>Computer Science</option>
+                <option>Mathematics</option>
+                <option>Accounting</option>
+                <option>Marketing</option>
+                <option>Economics</option>
+                <option>Graphic Design</option>
+                <option>Digital Marketing</option>
+                <option>Data Science</option>
+                <option>Entrepreneurship</option>
+            </select>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Create a password" required>
+
+            <label>Message</label>
+            <textarea id="message" rows="4" placeholder="Tell us what you want to learn"></textarea>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p class="auth-switch">
+            Already have an account? <a href="login.html">Login here</a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer class="footer-pro">
+    <div>
+        <h3>LearnSL</h3>
+        <p>Empowering students in Sierra Leone through digital learning.</p>
+    </div>
+
+    <div>
+        <h4>Quick Links</h4>
+        <p>Home | Courses | Materials | Contact</p>
+    </div>
+
+    <div>
+        <h4>Location</h4>
+        <p>Freetown, Sierra Leone</p>
+    </div>
+
+    <p class="copyright">© 2026 LearnSL Education Platform | Group 4</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

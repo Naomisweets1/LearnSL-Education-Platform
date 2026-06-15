@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - LearnSL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="logo">LearnSL</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="materials.html">Materials</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html" class="nav-btn">Sign Up</a>
+        <a href="login.html" class="nav-outline">Login</a>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h2>Explore Our Courses</h2>
+    <p>Choose from a wide range of beginner-friendly courses designed for students in Sierra Leone.</p>
+</section>
+
+<section class="page">
+
+    <input type="text" id="courseSearch" placeholder="Search for a course..." class="search-box">
+
+    <div class="courses-grid">
+
+        <div class="pro-course-card" onclick="toggleCourse('webdesign')">
+            <div class="course-icon">💻</div>
+            <h3>Web Design ▼</h3>
+            <p>Learn HTML, CSS and JavaScript.</p>
+
+            <div id="webdesign" class="course-details">
+                <p><strong>Duration:</strong> 12 Weeks</p>
+                <p><strong>Topics:</strong> HTML, CSS, JavaScript, Responsive Design</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('computerscience')">
+            <div class="course-icon">🖥️</div>
+            <h3>Computer Science ▼</h3>
+            <p>Programming and technology fundamentals.</p>
+
+            <div id="computerscience" class="course-details">
+                <p><strong>Duration:</strong> 14 Weeks</p>
+                <p><strong>Topics:</strong> Programming, Algorithms, Databases</p>
+                <p><strong>Level:</strong> Beginner to Intermediate</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('mathematics')">
+            <div class="course-icon">📐</div>
+            <h3>Mathematics ▼</h3>
+            <p>Improve problem-solving skills.</p>
+
+            <div id="mathematics" class="course-details">
+                <p><strong>Duration:</strong> 10 Weeks</p>
+                <p><strong>Topics:</strong> Algebra, Statistics, Problem Solving</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('accounting')">
+            <div class="course-icon">📊</div>
+            <h3>Accounting ▼</h3>
+            <p>Learn accounting principles and finance.</p>
+
+            <div id="accounting" class="course-details">
+                <p><strong>Duration:</strong> 12 Weeks</p>
+                <p><strong>Topics:</strong> Bookkeeping, Finance, Financial Records</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('marketing')">
+            <div class="course-icon">📢</div>
+            <h3>Marketing ▼</h3>
+            <p>Learn digital marketing strategies.</p>
+
+            <div id="marketing" class="course-details">
+                <p><strong>Duration:</strong> 8 Weeks</p>
+                <p><strong>Topics:</strong> Branding, Social Media, Digital Marketing</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('economics')">
+            <div class="course-icon">💰</div>
+            <h3>Economics ▼</h3>
+            <p>Learn economic principles and policies.</p>
+
+            <div id="economics" class="course-details">
+                <p><strong>Duration:</strong> 10 Weeks</p>
+                <p><strong>Topics:</strong> Microeconomics, Macroeconomics, Market Analysis</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('graphicdesign')">
+            <div class="course-icon">🎨</div>
+            <h3>Graphic Design ▼</h3>
+            <p>Learn Photoshop, Illustrator and visual design.</p>
+
+            <div id="graphicdesign" class="course-details">
+                <p><strong>Duration:</strong> 8 Weeks</p>
+                <p><strong>Topics:</strong> Photoshop, Illustrator, Visual Design</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('digitalmarketing')">
+            <div class="course-icon">📱</div>
+            <h3>Digital Marketing ▼</h3>
+            <p>Social media, branding and promotion.</p>
+
+            <div id="digitalmarketing" class="course-details">
+                <p><strong>Duration:</strong> 8 Weeks</p>
+                <p><strong>Topics:</strong> Social Media, Branding, Online Promotion</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('datascience')">
+            <div class="course-icon">📈</div>
+            <h3>Data Science ▼</h3>
+            <p>Learn analysis, visualization and statistics.</p>
+
+            <div id="datascience" class="course-details">
+                <p><strong>Duration:</strong> 12 Weeks</p>
+                <p><strong>Topics:</strong> Data Analysis, Visualization, Statistics</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="pro-course-card" onclick="toggleCourse('entrepreneurship')">
+            <div class="course-icon">🚀</div>
+            <h3>Entrepreneurship ▼</h3>
+            <p>Business planning and startup management.</p>
+
+            <div id="entrepreneurship" class="course-details">
+                <p><strong>Duration:</strong> 10 Weeks</p>
+                <p><strong>Topics:</strong> Business Planning, Innovation, Startups</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="learning-paths">
+
+    <div class="section-title">
+        <span class="section-label">Career Focus</span>
+        <h2>Popular Learning Paths</h2>
+    </div>
+
+    <div class="path-grid">
+
+        <div class="path-card">
+            <h3>Web Developer</h3>
+            <p>HTML, CSS, JavaScript and Responsive Design.</p>
+        </div>
+
+        <div class="path-card">
+            <h3>Business Analyst</h3>
+            <p>Accounting, Economics and Marketing.</p>
+        </div>
+
+        <div class="path-card">
+            <h3>Software Engineer</h3>
+            <p>Programming, Databases and Problem Solving.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer-pro">
+    <div>
+        <h3>LearnSL</h3>
+        <p>Empowering students in Sierra Leone through digital learning.</p>
+    </div>
+
+    <div>
+        <h4>Quick Links</h4>
+        <p>Home | Courses | Materials | Contact</p>
+    </div>
+
+    <div>
+        <h4>Location</h4>
+        <p>Freetown, Sierra Leone</p>
+    </div>
+
+    <p class="copyright">© 2026 LearnSL Education Platform | Group 4</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
